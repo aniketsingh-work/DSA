@@ -1,0 +1,10 @@
+# IDE files
+.idea/
+*.iml
+
+# Compiled output
+out/
+*.class
+
+# Temp files
+tree_output.txt
